@@ -1,0 +1,56 @@
+TM/Basic.lean: OK
+TM/Fin.lean: OK
+TM.lean: OK
+Machine.lean: OK
+Challenge403.lean: OK
+Digits403.lean: OK
+Iterates403.lean: OK
+Progress403.lean: OK
+Rank403.lean: OK
+Signed403.lean: OK
+Tape403.lean: OK
+lean-toolchain: OK
+rank.py: OK
+signed.py: OK
+verify.sh: OK
+Lean (version 4.34.0, arm64-apple-darwin24.6.0, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)
+Compiling TM/Basic
+Compiling TM/Fin
+Compiling TM
+Compiling Machine
+Compiling Digits403
+'Digits403.Eval.unique' does not depend on any axioms
+Compiling Tape403
+'Digits403.round_ok' depends on axioms: [propext, Quot.sound]
+'Digits403.round_stop' depends on axioms: [propext, Quot.sound]
+Compiling Iterates403
+'Digits403.all_tests' depends on axioms: [propext]
+Compiling Challenge403
+'Digits403.reach_of_test' depends on axioms: [propext, Quot.sound]
+'Digits403.stop_from_blank' depends on axioms: [propext, Quot.sound]
+'Digits403.sufficient' depends on axioms: [propext, Quot.sound]
+Compiling Progress403
+'Digits403.witness' depends on axioms: [propext, Quot.sound]
+Compiling Rank403
+'Digits403.halt_iff_rank' depends on axioms: [propext, Quot.sound]
+'Digits403.nonhalt_iff_bound' depends on axioms: [propext, Quot.sound]
+'Digits403.rank_scale' depends on axioms: [propext, Quot.sound]
+Compiling Signed403
+'Digits403.Signed.Step.unique' does not depend on any axioms
+'Digits403.Signed.halt_iff' depends on axioms: [propext, Quot.sound]
+'Digits403.Signed.nonhalt_iff' depends on axioms: [propext, Quot.sound]
+Rechecking TM.Basic
+Rechecking TM.Fin
+Rechecking TM
+Rechecking Machine
+Rechecking Digits403
+Rechecking Tape403
+Rechecking Iterates403
+Rechecking Challenge403
+Rechecking Progress403
+Rechecking Rank403
+Rechecking Signed403
+All eight branches agree with the full round on 8188 test cases.
+Blank tape through 3,000,000 steps. All 224 predicted tapes agree.
+Constructed K7 tape. Signed balance reaches -1. Raw machine reaches C1 after 249,109 transitions.
+PASS. Halting is equivalent to an odd majority in a finite prefix. The decision remains open.

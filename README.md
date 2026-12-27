@@ -6,6 +6,10 @@ The number **#403** refers to line 403, counting from one, in [mxdys’s list of
 
 The machine `1RB1RE_1RC0LD_1LB---_1RA1LD_1RA0RF_1RE0LC` has bbchallenge ID 151599. [Returns.lean](Returns.lean) proves `H151599.HaltsFromBlank ↔ Returns403.Fails Returns403.seed`. This equivalence has no assumption about a reserve, a minimum word length or an eventual return. A decision needs a proof of one side or its negation.
 
+## A parity test
+
+The [signed criterion](signed/) starts with the binary word 1001110 (78). Each even word adds one and each odd word subtracts one. [Lean proves](signed/Signed403.lean) that the machine halts exactly when some finite prefix has more odd words than even words. The missing step is to settle that prefix condition.
+
 ## An equivalent inequality
 
 The [finite rank criterion](rank/) gives another way to settle the same machine. Start with `(0011)^n 1` and count successful reads before the first C answer in the word calculation. The machine runs forever exactly when every finite count m satisfies **m + 3 > 3 × 2ⁿ**. [The Lean proof](rank/Rank403.lean) covers unfinished calls as well. The bound for all n remains open.
