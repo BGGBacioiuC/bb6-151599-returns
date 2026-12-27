@@ -6,6 +6,10 @@ The number **#403** refers to line 403, counting from one, in [mxdys’s list of
 
 The machine `1RB1RE_1RC0LD_1LB---_1RA1LD_1RA0RF_1RE0LC` has bbchallenge ID 151599. [Returns.lean](Returns.lean) proves `H151599.HaltsFromBlank ↔ Returns403.Fails Returns403.seed`. This equivalence has no assumption about a reserve, a minimum word length or an eventual return. A decision needs a proof of one side or its negation.
 
+## An equivalent inequality
+
+The [finite rank criterion](rank/) gives another way to settle the same machine. Start with `(0011)^n 1` and count successful reads before the first C answer in the word calculation. The machine runs forever exactly when every finite count m satisfies **m + 3 > 3 × 2ⁿ**. [The Lean proof](rank/Rank403.lean) covers unfinished calls as well. The bound for all n remains open.
+
 ## A test for proposed safety rules
 
 The [eight-loss example](falls/) uses a constructed tape for this same table. From 20 blocks, the machine loses one block in each of eight rounds. From seven blocks with the same region, it halts. A rule for the blank run has to allow for this behavior on other starts or prove that its hypotheses exclude them. The search, raw replays and Lean certificates are in [falls/](falls/README.md).
