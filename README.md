@@ -6,6 +6,10 @@ The number **#403** refers to line 403, counting from one, in [mxdys’s list of
 
 The machine `1RB1RE_1RC0LD_1LB---_1RA1LD_1RA0RF_1RE0LC` has bbchallenge ID 151599. [Returns.lean](Returns.lean) proves `H151599.HaltsFromBlank ↔ Returns403.Fails Returns403.seed`. This equivalence has no assumption about a reserve, a minimum word length or an eventual return. A decision needs a proof of one side or its negation.
 
+## A test for proposed safety rules
+
+The [eight-loss example](falls/) uses a constructed tape for this same table. From 20 blocks, the machine loses one block in each of eight rounds. From seven blocks with the same region, it halts. A rule for the blank run has to allow for this behavior on other starts or prove that its hypotheses exclude them. The search, raw replays and Lean certificates are in [falls/](falls/README.md).
+
 ## The program
 
 Start with operation B, an empty stack and an empty input. Below, C, E and D stand for the bit strings `11`, `1010` and `101000` respectively. The empty input represents `01` followed by blank tape. The operation and input letters are symbols in the program, separate from the machine states.

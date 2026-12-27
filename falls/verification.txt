@@ -1,0 +1,45 @@
+TM/Basic.lean: OK
+TM/Fin.lean: OK
+TM.lean: OK
+Machine.lean: OK
+lean-toolchain: OK
+WBase.lean: OK
+Witness7.lean: OK
+Witness20.lean: OK
+check.sh: OK
+replay.py: OK
+regions.txt: OK
+run.sh: OK
+search.cpp: OK
+targets.py: OK
+5 losses from a region of 3 + 78 pairs
+Twenty-block replay [(20, 0), (19, 1598), (18, 4214), (17, 12930), (16, 34166), (15, 37822)]
+Short replay [(4, 0), (3, 574), (2, 2166), (1, 9858), (0, 30070)] C1 at 32653
+6 losses from a region of 3 + 121 pairs
+Twenty-block replay [(20, 0), (19, 1628), (18, 3772), (17, 10318), (16, 41020), (15, 70956), (14, 74254)]
+Short replay [(5, 0), (4, 668), (3, 1852), (2, 7438), (1, 37180), (0, 66156)] C1 at 68445
+7 losses from a region of 3 + 135 pairs
+Twenty-block replay [(20, 0), (19, 1598), (18, 4744), (17, 13708), (16, 43216), (15, 91186), (14, 120870), (13, 124474)]
+Short replay [(6, 0), (5, 702), (4, 2952), (3, 11020), (2, 39632), (1, 86706), (0, 115494)] C1 at 118153
+8 losses from a region of 3 + 248 pairs
+Twenty-block replay [(20, 0), (19, 1628), (18, 3772), (17, 10318), (16, 37822), (15, 113566), (14, 220958), (13, 252274), (12, 255814)]
+Short replay [(7, 0), (6, 796), (5, 2108), (4, 7822), (3, 34494), (2, 109406), (1, 215966), (0, 246450)] C1 at 249109
+Lean (version 4.34.0, arm64-apple-darwin24.6.0, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)
+Compiling TM/Basic
+Compiling TM/Fin
+Compiling TM
+Compiling Machine
+Compiling WBase
+'Witness403.StopsAt.halts' depends on axioms: [propext, Quot.sound]
+Compiling Witness7
+'Witness403.K7.unsafeSeven' depends on axioms: [propext, Quot.sound]
+Compiling Witness20
+'Witness403.K20.eightLosses' depends on axioms: [propext, Quot.sound]
+Rechecking TM.Basic
+Rechecking TM.Fin
+Rechecking TM
+Rechecking Machine
+Rechecking WBase
+Rechecking Witness7
+Rechecking Witness20
+PASS. These are constructed starting tapes. The blank-tape case is open.
