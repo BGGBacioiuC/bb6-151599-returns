@@ -1,0 +1,86 @@
+TM/Basic.lean: OK
+TM/Fin.lean: OK
+TM.lean: OK
+Machine.lean: OK
+Challenge403.lean: OK
+Digits403.lean: OK
+Example403.lean: OK
+Iterates403.lean: OK
+Loss403.lean: OK
+Phase403.lean: OK
+Progress403.lean: OK
+Rank403.lean: OK
+Signed403.lean: OK
+Tape403.lean: OK
+Lean (version 4.34.0, arm64-apple-darwin24.6.0, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)
+Compiling TM/Basic
+Compiling TM/Fin
+Compiling TM
+Compiling Machine
+Compiling Digits403
+'Digits403.Eval.unique' does not depend on any axioms
+Compiling Tape403
+'Digits403.round_ok' depends on axioms: [propext, Quot.sound]
+'Digits403.round_stop' depends on axioms: [propext, Quot.sound]
+Compiling Iterates403
+'Digits403.all_tests' depends on axioms: [propext]
+Compiling Challenge403
+'Digits403.reach_of_test' depends on axioms: [propext, Quot.sound]
+'Digits403.stop_from_blank' depends on axioms: [propext, Quot.sound]
+'Digits403.sufficient' depends on axioms: [propext, Quot.sound]
+Compiling Progress403
+'Digits403.witness' depends on axioms: [propext, Quot.sound]
+Compiling Rank403
+'Digits403.halt_iff_rank' depends on axioms: [propext, Quot.sound]
+'Digits403.nonhalt_iff_bound' depends on axioms: [propext, Quot.sound]
+'Digits403.rank_scale' depends on axioms: [propext, Quot.sound]
+Compiling Signed403
+'Digits403.Signed.Step.unique' does not depend on any axioms
+'Digits403.Signed.halt_iff' depends on axioms: [propext, Quot.sound]
+'Digits403.Signed.nonhalt_iff' depends on axioms: [propext, Quot.sound]
+Compiling Loss403
+'Digits403.Loss.noSPPL' does not depend on any axioms
+'Digits403.Loss.noSPPR' does not depend on any axioms
+'Digits403.Loss.sppP' does not depend on any axioms
+Compiling Phase403
+'Digits403.Loss.halt_iff' depends on axioms: [propext, Quot.sound]
+'Digits403.Loss.double_requires_gain' does not depend on any axioms
+'Digits403.Loss.no_double_at_zero' does not depend on any axioms
+'Digits403.Loss.halt_iff_terminal' depends on axioms: [propext, Quot.sound]
+'Digits403.Loss.nonhalt_iff_reserve' depends on axioms: [propext, Quot.sound]
+'Digits403.Loss.excluded_suffix' does not depend on any axioms
+Compiling Guard403
+'Digits403.Loss.Guard.nonhalt_of_no_threat' depends on axioms: [propext, Quot.sound]
+'Digits403.Loss.Guard.after_q' does not depend on any axioms
+Compiling Filter403
+'Digits403.Loss.Filter.cover' depends on axioms: [propext, Quot.sound]
+'Digits403.Loss.Filter.forceG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Digits403.Loss.Filter.jz' does not depend on any axioms
+'Digits403.Loss.Filter.two_gains' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Recovery403
+'Digits403.Loss.Recovery.forceG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Digits403.Loss.Recovery.two_gains' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling SeedLow
+Compiling Low403
+'Digits403.Loss.Low.start' depends on axioms: [propext]
+'Digits403.Loss.Low.secondReady' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Digits403.Loss.Low.nonhalt_of_low_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rechecking TM.Basic
+Rechecking TM.Fin
+Rechecking TM
+Rechecking Machine
+Rechecking Digits403
+Rechecking Tape403
+Rechecking Iterates403
+Rechecking Challenge403
+Rechecking Progress403
+Rechecking Rank403
+Rechecking Signed403
+Rechecking Loss403
+Rechecking Phase403
+Rechecking Guard403
+Rechecking Filter403
+Rechecking Recovery403
+Rechecking SeedLow
+Rechecking Low403
+PASS. The conditional monitor and local exclusions hold. The decision remains open.

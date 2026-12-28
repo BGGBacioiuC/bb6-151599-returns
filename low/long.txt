@@ -1,0 +1,17 @@
+controls bpppppq drop 5, ppgppggp drop 3, both rejected
+drop 1 rows 36..36 p 26 -> 25
+first loss row 36 preceding gains 26
+drop 2 rows 67..68 pp 37 -> 35
+first separated pair 366568..366573 pqhhsp
+drop 3 rows 817826..817835 ppqhhchupp 437239 -> 437236
+rows 80000000 independently compared 2400000 final balance 42662665
+losses 3751573 zero gaps 341267 separated 287 pairs 415
+largest drop 3 gap violations 0
+first arrivals at drop three by path
+11 ppqghupp
+10 ppqhcupp
+394 ppqhhchupp
+recoveries 415 by path
+395 qhgcg
+10 qhgcv
+10 qhhgcv

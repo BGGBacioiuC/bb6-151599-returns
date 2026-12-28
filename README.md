@@ -6,6 +6,10 @@ The number **#403** refers to line 403, counting from one, in [mxdys’s list of
 
 The machine `1RB1RE_1RC0LD_1LB---_1RA1LD_1RA0RF_1RE0LC` has bbchallenge ID 151599. [Returns.lean](Returns.lean) proves `H151599.HaltsFromBlank ↔ Returns403.Fails Returns403.seed`. This equivalence has no assumption about a reserve, a minimum word length or an eventual return. A decision needs a proof of one side or its negation.
 
+## A sufficient rule at low reserve
+
+The [three-unit test](low/) discards all surplus above three. When a loss takes this smaller balance from one to zero, two particular word endings force two gains before the next possible loss. Lean proves that if those endings cover every such event, the machine never halts. [The proof](low/Low403.lean) leaves that premise open. The [experiment](low/long.txt) observed 415 such events in 80 million compressed rows from blank, all covered. A third ending would require further analysis.
+
 ## A restriction on losses
 
 The [two-phase calculation](phase/) tracks a word and a reserve. Lean proves that a halt from blank is equivalent to reaching the pending phase with zero reserve. It also rules out every base parameter ending in `101100111`. One [constructed example](phase/Example403.lean) with that ending runs out of reserve in three rows. The [replay](phase/verification.txt) checks the proofs and simulates both the constructed tape and the blank start. A bound for all reachable words remains open.
