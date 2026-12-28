@@ -1,0 +1,7 @@
+5507846 P 1 size 8420643 bank 2940420 increment 2940420 from -1 read -1 agree 0 firstsame 0 total 0
+13134049 P 1 size 20093737 bank 7006976 increment 4066556 from 8420643 read 617 agree 89016 firstsame 0 total 0
+LOOP FOUND 13134049
+20760252 P 1 size 31766831 bank 11073532 increment 4066556 from 20093737 read 617 agree 200000 firstsame 7626203 total 7626203
+LOOP FOUND 20760252
+28386455 P 1 size 43439925 bank 15140088 increment 4066556 from 31766831 read 617 agree 200000 firstsame 7626203 total 7626203
+LOOP FOUND 28386455

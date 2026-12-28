@@ -1,6 +1,6 @@
 # A return program for BB(6) machine 151599
 
-**The halting question remains open.** This repository gives a small executable search target and a Lean 4 proof of its equivalence to the blank-tape problem.
+**New computer-assisted nonhalting argument, awaiting independent review.** [The repeatable segment](loop/) returns after 13,969,659 arithmetic rounds with 4,066,556 more blocks. The existing Lean proofs connect the arithmetic to the original machine. The new finite calculation is checked in C and has not yet been certified in Lean. The earlier conditional approaches below remain available for comparison.
 
 The number **#403** refers to line 403, counting from one, in [mxdys’s list of 465 representatives dated 25 December 2026](https://wiki.bbchallenge.org/wiki/Holdouts_lists#BB(6)). Use the full table to compare results across lists.
 
