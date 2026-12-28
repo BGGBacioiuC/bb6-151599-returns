@@ -2,6 +2,17 @@
 
 **Computer-assisted nonhalting argument.** This is a finite replay followed by induction for the exact table `1RB1RE_1RC0LD_1LB---_1RA1LD_1RA0RF_1RE0LC`. The finite replay is presently checked in C. There is no claim of a completed Lean proof of this replay or of external confirmation.
 
+## Check the induction and the finite inputs separately
+
+[Repeat403.lean](Repeat403.lean) proves `numerical_target`, which takes two finite statements as hypotheses and concludes nonhalting of the raw table. Run `sh proof.sh` with Lean 4.34.0 and leanchecker. [The transcript](verified.txt) rechecks all 12 modules. The theorem uses only propext and Quot.sound. Its two hypotheses remain external computational checks.
+
+Run `cc -O3 -std=c11 Clipped.c -o clipped && ./clipped` for exactly the two finite computations. [The output](clipped.txt) includes the 3,000-bit suffix in ordinary high-to-low order.
+
+1. Compute 10,090,991 rounds from the empty word with zero blocks. Take the last 3,000 bits of the resulting active word and verify the block count of 2,940,422.
+2. Keep just those bits and three blocks. Both empty-word branches now abort. Run 13,969,659 rounds. The stack never shrinks below 2,382 bits and the reserve never drops below one block. The final stack of length 11,676,094 again ends in exactly the original 3,000 bits, with 4,066,559 blocks.
+
+Since the second calculation cannot use either empty-word rule, all its digit derivations are valid with an arbitrary higher prefix. In the formal interface, `Piece` expresses precisely this property. The C program does not build Lean proof terms for these two computations. The induction, the lift to arbitrary extra blocks, and the conclusion for the six-state machine are all proved in Lean assuming those inputs. The earlier conditional low-reserve hypothesis is unnecessary.
+
 ## Reproduce from the blank tape
 
 Run `cc -O3 -std=c11 DirectLoop.c -o direct && ./direct`. The algorithm begins with the empty word and zero blocks. It does not import a checkpoint. [direct.log](direct.log) gives the result.
