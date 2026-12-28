@@ -6,6 +6,8 @@
 
 **Result claimed by this project, pending independent review.** Starting in state A on an all-zero tape, this machine runs forever. It never takes its only halting transition, C reading 1.
 
+> Thank you Pentru Hlihor for telling me about BB Challenge! Result dedicated to you!
+
 **Recommendation.** Remove this representative from the BB(6) holdouts once the maintainers verify the proof. This page records a computer-assisted proof. Official list changes are up to the maintainers.
 
 | Identification | Value |
