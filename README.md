@@ -6,6 +6,10 @@ The number **#403** refers to line 403, counting from one, in [mxdys’s list of
 
 The machine `1RB1RE_1RC0LD_1LB---_1RA1LD_1RA0RF_1RE0LC` has bbchallenge ID 151599. [Returns.lean](Returns.lean) proves `H151599.HaltsFromBlank ↔ Returns403.Fails Returns403.seed`. This equivalence has no assumption about a reserve, a minimum word length or an eventual return. A decision needs a proof of one side or its negation.
 
+## A restriction on losses
+
+The [two-phase calculation](phase/) tracks a word and a reserve. Lean proves that a halt from blank is equivalent to reaching the pending phase with zero reserve. It also rules out every base parameter ending in `101100111`. One [constructed example](phase/Example403.lean) with that ending runs out of reserve in three rows. The [replay](phase/verification.txt) checks the proofs and simulates both the constructed tape and the blank start. A bound for all reachable words remains open.
+
 ## A parity test
 
 The [signed criterion](signed/) starts with the binary word 1001110 (78). Each even word adds one and each odd word subtracts one. [Lean proves](signed/Signed403.lean) that the machine halts exactly when some finite prefix has more odd words than even words. The missing step is to settle that prefix condition.
