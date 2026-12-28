@@ -1,10 +1,16 @@
-# A return program for BB(6) machine 151599
+# BB(6) machine 151599 · NON-HALTING
 
-**New computer-assisted nonhalting argument, awaiting independent review.** [The repeatable segment](loop/) returns after 13,969,659 arithmetic rounds with 4,066,556 more blocks. The existing Lean proofs connect the arithmetic to the original machine. The new finite calculation is checked in C and has not yet been certified in Lean. The earlier conditional approaches below remain available for comparison.
+`1RB1RE_1RC0LD_1LB---_1RA1LD_1RA0RF_1RE0LC`
 
-The number **#403** refers to line 403, counting from one, in [mxdys’s list of 465 representatives dated 25 December 2026](https://wiki.bbchallenge.org/wiki/Holdouts_lists#BB(6)). Use the full table to compare results across lists.
+**[Holdout #403 — result, proof and verification instructions](151599/)**
 
-The machine `1RB1RE_1RC0LD_1LB---_1RA1LD_1RA0RF_1RE0LC` has bbchallenge ID 151599. [Returns.lean](Returns.lean) proves `H151599.HaltsFromBlank ↔ Returns403.Fails Returns403.seed`. This equivalence has no assumption about a reserve, a minimum word length or an eventual return. A decision needs a proof of one side or its negation.
+From a blank tape in state A, this machine runs forever. We recommend removing it from the holdout list after independent verification. The [computer-assisted proof](loop/) finds a repeatable segment that adds 4,066,556 blocks every 13,969,659 arithmetic rounds. Lean checks the induction and the connection to the raw machine. The two finite witnesses are checked in C. Official list status is up to the maintainers.
+
+## Earlier reductions and experiments
+
+The decision above uses the repeatable segment. The earlier tests below provide alternative descriptions and regression cases.
+
+[Returns.lean](Returns.lean) proves `H151599.HaltsFromBlank ↔ Returns403.Fails Returns403.seed` for the return program below.
 
 ## A sufficient rule at low reserve
 
@@ -12,15 +18,15 @@ The [three-unit test](low/) discards all surplus above three. When a loss takes 
 
 ## A restriction on losses
 
-The [two-phase calculation](phase/) tracks a word and a reserve. Lean proves that a halt from blank is equivalent to reaching the pending phase with zero reserve. It also rules out every base parameter ending in `101100111`. One [constructed example](phase/Example403.lean) with that ending runs out of reserve in three rows. The [replay](phase/verification.txt) checks the proofs and simulates both the constructed tape and the blank start. A bound for all reachable words remains open.
+The [two-phase calculation](phase/) tracks a word and a reserve. Lean proves that a halt from blank is equivalent to reaching the pending phase with zero reserve. It also rules out every base parameter ending in `101100111`. One [constructed example](phase/Example403.lean) with that ending runs out of reserve in three rows. The [replay](phase/verification.txt) checks the proofs and simulates both the constructed tape and the blank start. The repeatable segment supplies the required protection on the blank run.
 
 ## A parity test
 
-The [signed criterion](signed/) starts with the binary word 1001110 (78). Each even word adds one and each odd word subtracts one. [Lean proves](signed/Signed403.lean) that the machine halts exactly when some finite prefix has more odd words than even words. The missing step is to settle that prefix condition.
+The [signed criterion](signed/) starts with the binary word 1001110 (78). Each even word adds one and each odd word subtracts one. [Lean proves](signed/Signed403.lean) that the machine halts exactly when some finite prefix has more odd words than even words.
 
 ## An equivalent inequality
 
-The [finite rank criterion](rank/) gives another way to settle the same machine. Start with `(0011)^n 1` and count successful reads before the first C answer in the word calculation. The machine runs forever exactly when every finite count m satisfies **m + 3 > 3 × 2ⁿ**. [The Lean proof](rank/Rank403.lean) covers unfinished calls as well. The bound for all n remains open.
+The [finite rank criterion](rank/) gives another way to settle the same machine. Start with `(0011)^n 1` and count successful reads before the first C answer in the word calculation. The machine runs forever exactly when every finite count m satisfies **m + 3 > 3 × 2ⁿ**. [The Lean proof](rank/Rank403.lean) covers unfinished calls as well.
 
 ## A test for proposed safety rules
 
@@ -59,7 +65,7 @@ At step 3 the active operation is U with a D still available. At step 4 the inpu
 
 The raw machine reaches the entry configuration in 59 steps. `Left` is an inductive description of the tape to the left of the head. It records how to resume pending work after the current operation returns. `dispatch` and `advance` check the local tape transitions. Each successful program step consumes a positive number of raw transitions. The failure branch reaches the raw C1 halt. Induction on a finite failure trace gives one implication. For the other, `cover` shows that either the program fails or it can account for any requested number of raw transitions. This argument also handles computations in which a call never returns.
 
-## Replay
+## Replay the earlier return-program equivalence
 
 From a checkout, run `sh verify.sh` with Lean 4.34.0 and leanchecker on the path, plus Python 3, curl, and either shasum or sha256sum. The [toolchain file](lean-toolchain) selects Lean 4.34.0 for elan. An optional first argument points at a local checkout of the pinned upstream tree. The script checks source hashes and rebuilds in a new directory. [The transcript](verification.txt) includes the kernel replay and the assumptions of the equivalence, `propext` and `Quot.sound`.
 
