@@ -1,0 +1,110 @@
+BusyCoq proof commit 65cb41f59721de8a3bfa7d01280ccaefb61824e4
+The Coq Proof Assistant, version 8.20.1
+compiled with OCaml 4.14.2
+c44a0ae086125329497239bd78ea6cbde33bc79a376e57ac87c85888612bcfbc  SuffixReturn.v
+ed310044a6920275dcb349c3b759a49dbf513e5fc8abd880c648d19dae87caad  Audit403.v
+Building dependencies of Individual62
+Compiling SuffixReturn.v including both finite computations
+Closed under the global context
+Checking all transitions, blank start, theorem type and failure cases
+nonhalt
+     : ~ halts tm c0
+Closed under the global context
+Closed under the global context
+Rechecking the audit, proof and dependencies
+
+CONTEXT SUMMARY
+===============
+
+* Theory: Set is predicative
+
+* Theory: Rewrite rules are not allowed
+
+* Axioms:
+    Coq.Numbers.Cyclic.Int63.PrimInt63.compares
+    Coq.Array.PArray.get_set_other
+    Coq.Numbers.Cyclic.Int63.Uint63.mod_spec
+    Coq.Array.PArray.get_make
+    Coq.Array.PArray.get_copy
+    Coq.Numbers.Cyclic.Int63.Uint63.addcarryc_def_spec
+    Coq.Array.PArray.array_ext
+    Coq.Numbers.Cyclic.Int63.PrimInt63.diveucl_21
+    Coq.Numbers.Cyclic.Int63.Uint63.subc_def_spec
+    Coq.Array.PArray.leb_length
+    Coq.Numbers.Cyclic.Int63.Uint63.addmuldiv_def_spec
+    BusyCoq.LibTactics.inj_pair2
+    Coq.Array.PArray.length
+    Coq.Numbers.Cyclic.Int63.Uint63.tail0_spec
+    Coq.Numbers.Cyclic.Int63.Uint63.leb_spec
+    Coq.Numbers.Cyclic.Int63.Uint63.head0_spec
+    Coq.Numbers.Cyclic.Int63.PrimInt63.addmuldiv
+    Coq.Array.PArray.length_make
+    Coq.Array.PArray.length_copy
+    Coq.Numbers.Cyclic.Int63.PrimInt63.addcarryc
+    Coq.Logic.ProofIrrelevance.proof_irrelevance
+    Coq.Numbers.Cyclic.Int63.Uint63.mulc_spec
+    Coq.Numbers.Cyclic.Int63.Uint63.diveucl_def_spec
+    Coq.Logic.FunctionalExtensionality.functional_extensionality_dep
+    Coq.Numbers.Cyclic.Int63.Uint63.add_spec
+    Coq.Numbers.Cyclic.Int63.PrimInt63.tail0
+    Coq.Numbers.Cyclic.Int63.PrimInt63.head0
+    Coq.Numbers.Cyclic.Int63.PrimInt63.subc
+    Coq.Numbers.Cyclic.Int63.PrimInt63.mulc
+    Coq.Numbers.Cyclic.Int63.PrimInt63.mods
+    Coq.Numbers.Cyclic.Int63.PrimInt63.lxor
+    Coq.Numbers.Cyclic.Int63.PrimInt63.ltsb
+    Coq.Numbers.Cyclic.Int63.PrimInt63.lesb
+    Coq.Numbers.Cyclic.Int63.PrimInt63.land
+    Coq.Numbers.Cyclic.Int63.PrimInt63.divs
+    Coq.Numbers.Cyclic.Int63.PrimInt63.addc
+    Coq.Numbers.Cyclic.Int63.PrimInt63.sub
+    Coq.Numbers.Cyclic.Int63.PrimInt63.mul
+    Coq.Numbers.Cyclic.Int63.PrimInt63.mod
+    Coq.Numbers.Cyclic.Int63.PrimInt63.ltb
+    Coq.Numbers.Cyclic.Int63.PrimInt63.lsr
+    Coq.Numbers.Cyclic.Int63.PrimInt63.lsl
+    Coq.Numbers.Cyclic.Int63.PrimInt63.lor
+    Coq.Numbers.Cyclic.Int63.PrimInt63.leb
+    Coq.Numbers.Cyclic.Int63.PrimInt63.int
+    Coq.Numbers.Cyclic.Int63.PrimInt63.eqb
+    Coq.Numbers.Cyclic.Int63.PrimInt63.div
+    Coq.Numbers.Cyclic.Int63.PrimInt63.asr
+    Coq.Numbers.Cyclic.Int63.PrimInt63.add
+    Coq.Array.PArray.array
+    Coq.Array.PArray.make
+    Coq.Array.PArray.copy
+    Coq.Array.PArray.set
+    Coq.Array.PArray.get
+    Coq.Array.PArray.get_set_same
+    Coq.Numbers.Cyclic.Int63.Uint63.eqb_correct
+    Coq.Numbers.Cyclic.Int63.Uint63.lxor_spec
+    Coq.Numbers.Cyclic.Int63.Uint63.eqb_refl
+    Coq.Numbers.Cyclic.Int63.PrimInt63.subcarryc
+    Coq.Numbers.Cyclic.Int63.Uint63.ltb_spec
+    Coq.Numbers.Cyclic.Int63.Uint63.lsr_spec
+    Coq.Numbers.Cyclic.Int63.Uint63.lsl_spec
+    Coq.Numbers.Cyclic.Int63.Uint63.subcarryc_def_spec
+    Coq.Numbers.Cyclic.Int63.Uint63.compare_def_spec
+    Coq.Numbers.Cyclic.Int63.Uint63.div_spec
+    Coq.Numbers.Cyclic.Int63.Uint63.mul_spec
+    Coq.Numbers.Cyclic.Int63.Uint63.of_to_Z
+    Coq.Logic.Eqdep.Eq_rect_eq.eq_rect_eq
+    Coq.Numbers.Cyclic.Int63.Uint63.sub_spec
+    Coq.Array.PArray.length_set
+    Coq.Numbers.Cyclic.Int63.Uint63.land_spec
+    Coq.Array.PArray.get_out_of_bounds
+    Coq.Numbers.Cyclic.Int63.Uint63.lor_spec
+    Coq.Array.PArray.default_set
+    Coq.Numbers.Cyclic.Int63.PrimInt63.diveucl
+    Coq.Numbers.Cyclic.Int63.Uint63.diveucl_21_spec
+    Coq.Array.PArray.default
+    Coq.Numbers.Cyclic.Int63.PrimInt63.compare
+    Coq.Numbers.Cyclic.Int63.Uint63.addc_def_spec
+
+* Constants/Inductives relying on type-in-type: <none>
+
+* Constants/Inductives relying on unsafe (co)fixpoints: <none>
+
+* Inductives whose positivity is assumed: <none>
+
+PASS. BusyCoq proves that machine 151599 does not halt from blank.

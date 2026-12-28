@@ -4,7 +4,7 @@
 
 **[Holdout #403 — result, proof and verification instructions](151599/)**
 
-From a blank tape in state A, this machine runs forever. We recommend removing it from the holdout list after independent verification. The [computer-assisted proof](loop/) finds a repeatable segment that adds 4,066,556 blocks every 13,969,659 arithmetic rounds. Lean checks the induction and the connection to the raw machine. The two finite witnesses are checked in C. Official list status is up to the maintainers.
+From a blank tape in state A, this machine runs forever. [The Rocq proof](rocq/) checks both finite computations and the induction for the raw Turing machine. It uses a repeatable segment that adds 4,066,556 blocks every 13,969,659 arithmetic rounds. The proof is in [BusyCoq PR #166](https://github.com/ccz181078/busycoq/pull/166). The maintainers decide the official list.
 
 > Thank you Petru Hlihor for telling me about BB Challenge! Result dedicated to you!
 

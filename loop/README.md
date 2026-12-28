@@ -1,6 +1,8 @@
 # A repeatable segment for BB(6) machine 151599, holdout 403
 
-**Computer-assisted nonhalting argument.** This is a finite replay followed by induction for the exact table `1RB1RE_1RC0LD_1LB---_1RA1LD_1RA0RF_1RE0LC`. The finite replay is presently checked in C. There is no claim of a completed Lean proof of this replay or of external confirmation.
+The [complete Rocq proof](../rocq/) now includes both finite computations and proves non-halting directly in BusyCoq. This folder preserves the earlier Lean and C argument.
+
+**Computer-assisted nonhalting argument.** This is a finite replay followed by induction for the exact table `1RB1RE_1RC0LD_1LB---_1RA1LD_1RA0RF_1RE0LC`. In this earlier version, C checks the finite replay and Lean checks the induction assuming that replay.
 
 ## Check the induction and the finite inputs separately
 
